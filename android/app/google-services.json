@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "221807668248",
+    "project_id": "hackathon-61f97",
+    "storage_bucket": "hackathon-61f97.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:221807668248:android:dc05c9b695d4898afe676d",
+        "android_client_info": {
+          "package_name": "com.example.hackathon"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "221807668248-9ssqt7ikhlpb3c3hbt87k0kpgodgs98d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.hackathon",
+            "certificate_hash": "2fd028c0a7555e16ebb5811a399f12900fc32438"
+          }
+        },
+        {
+          "client_id": "221807668248-lvb0of8v0aipqb5idiisc4tjp6jqke5a.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgJYGdlmRRds8toPG2Vd1EPL1J3XizZ3Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "221807668248-lvb0of8v0aipqb5idiisc4tjp6jqke5a.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "221807668248-q4pjtheekbh0c2083limhn29jhhtt5jh.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.hackathon"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
